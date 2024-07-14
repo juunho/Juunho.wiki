@@ -1,31 +1,3 @@
-</br>
-</br>
-
-<div align="center">
-  
-![header](https://capsule-render.vercel.app/api?type=transparent&height=130&section=header&text=Junho%20Bae&fontSize=88&fontAlignY=38&desc=Data%20Scientist%20|%20AI%20Researcher%20&descAlignY=75&descAlign=60)
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white">
-<img src="https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white">
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white">
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white">
-<img src="https://img.shields.io/badge/BentoML-FF6F61?style=flat&logo=bentoml&logoColor=white">
-<img src="https://img.shields.io/badge/Tableau-4CAF50?style=flat&logo=tableau&logoColor=white">
-</div>
-
-</br>
-
-## About Me
-I am currently employed at SK inc. C&C as a Data Scientist specializing in Generative AI.
-
-And I'm presently interested in Retrieval-Augmented Generation(RAG) and LLM Orchestration.
-
--&nbsp;Contact Me: [![Linkedin](https://i.sstatic.net/gVE0j.png) **Linkedin**](https://www.linkedin.com/in/juunho)
-
--&nbsp;More About Me: [:page_facing_up: **Curriculum Vitae**](https://github.com/juunho/Juunho/blob/18e6f54c08f5115360528e6962a6633f661cfd0b/CV_240515.pdf)
-
-</br>
-
 ## Projects
 
 <p align="center">
